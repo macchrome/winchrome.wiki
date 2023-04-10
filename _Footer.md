@@ -1,1 +1,1 @@
-Maggot He-Man Rapid Development Build Systems
+Maggot - He-Man Rapid Development Build Systems
