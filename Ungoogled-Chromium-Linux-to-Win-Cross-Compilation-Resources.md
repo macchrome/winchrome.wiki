@@ -209,6 +209,26 @@ target_os="mac"
 
 
 
+# Build and package
+
+cd "out/mac/Chromium.app/Contents/Frameworks/Chromium Framework.framework/Versions" && \
+rm -rf Current && \
+ln -s  117.0.5938.92 Current && \
+cd .. && \
+rm -rf  Resources Helpers Libraries Chromium\ Framework && \
+ln -s  Versions/Current/Resources  Resources && \
+ln -s  Versions/Current/Helpers Helpers && \
+ln -s  Versions/Current/Libraries  Libraries && \
+ln -s  Versions/Current/Chromium\ Framework   Chromium\ Framework
+
+ADD Widevine if desired
+
+XZ_OPT=-9 tar -cvJf Chromium.app.cromite-117.0.5938.112.tar.xz    Chromium.app/
+or
+XZ_OPT=-9 tar -cvJf Cromite.app-117.0.5938.112.tar.xz    Cromite.app/
+
+
+
 
 
 
