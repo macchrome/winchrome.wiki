@@ -106,9 +106,13 @@ In tools/clang/scripts/update.py
 `   DownloadAndUnpackPackage(package_file, dir, host_os)`
 
 `-  if package_name == 'clang' and 'mac' in target_os:`
+
 `+  if package_name == 'clang' and 'win' in target_os:`
+
      `DownloadAndUnpackClangMacRuntime(dir)`
+
    `if package_name == 'clang' and 'win' in target_os:`
+
      `# When doing win/cross builds on other hosts, get the Windows runtime`
 
 # gsync build
