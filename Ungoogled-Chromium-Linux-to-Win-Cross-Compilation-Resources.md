@@ -138,7 +138,7 @@ Pre-compiled (by me) https://github.com/macchrome/chromium/blob/v117.0.5938.92/c
 
 ### Prior to performing a conventional Windows cross-build
 
-https://github.com/macchrome/chromium/blob/v117.0.5938.92/DEPs.dif
+https://github.com/macchrome/chromium/blob/v117.0.5938.92/DEPs.diff
 
 
 ### Prepare clang toolchain
