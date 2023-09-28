@@ -80,6 +80,7 @@ https://chromium.googlesource.com/chromium/src/+/refs/tags/117.0.5938.114/build/
 
 
 https://github.com/macchrome/chromium/blob/v117.0.5938.92/prepare_sdk.sh
+(Crude but effective caveman script)
 
 
 ### Create archive 
@@ -98,7 +99,7 @@ Pre-compiled (by me) https://github.com/macchrome/chromium/blob/v117.0.5938.92/c
 
 https://github.com/macchrome/chromium/blob/v117.0.5938.92/DEPs.diff
 
-Basically, xz (for arm64 builds), mig, and google toolbox for mac is required
+Basically, xz (for arm64 builds), mig, and google toolbox for mac
 
 
 ### Prepare clang toolchain
