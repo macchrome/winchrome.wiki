@@ -136,7 +136,7 @@ mv strip strip.org
 
 ln -s  ../../../../../../../../../third_party/llvm-build/Release+Asserts/bin/llvm-objcopy strip
 
-For debug/symbol builds: populate clang/dsymutil/bin with an Intel AMD x86_64 statically limked executable dsymutil:
+**For debug/symbol builds: populate clang/dsymutil/bin with an Intel AMD x86_64 statically limked executable dsymutil:**
 
 https://github.com/macchrome/chromium/blob/v117.0.5938.92/dsymutil.gz
 
