@@ -98,6 +98,8 @@ Pre-compiled (by me) https://github.com/macchrome/chromium/blob/v117.0.5938.92/c
 
 https://github.com/macchrome/chromium/blob/v117.0.5938.92/DEPs.diff
 
+Basically, xz (for arm64 builds), mig, and google toolbox for mac is required
+
 
 ### Prepare clang toolchain
 
@@ -134,7 +136,10 @@ mv strip strip.org
 
 ln -s  ../../../../../../../../../third_party/llvm-build/Release+Asserts/bin/llvm-objcopy strip
 
-For cromite debug builds: populate clang/dsymutil/bin with an x86_64 executable dsymutil
+For debug/symbol builds: populate clang/dsymutil/bin with an Intel AMD x86_64 statically limked executable dsymutil:
+
+https://github.com/macchrome/chromium/blob/v117.0.5938.92/dsymutil.gz
+
 
 
 # Additional gn args
@@ -145,6 +150,12 @@ target_os="mac"
 
 
 # Build and package
+
+The arm64 macOS build requires vpython3:
+
+export PATH=/volumes/disk3/bromite/depot_tools/.cipd_bin:$PATH
+
+
 
 cd "out/mac/Chromium.app/Contents/Frameworks/Chromium Framework.framework/Versions" && \
 rm -rf Current && \
