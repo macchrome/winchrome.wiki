@@ -145,7 +145,12 @@ https://github.com/macchrome/chromium/blob/v117.0.5938.92/dsymutil.gz
 # Additional gn args
 
 use_system_xcode=false 
+
 target_os="mac"
+
+target_cpu = "arm64"  || target_cpu = "x64"
+
+
 
 
 
