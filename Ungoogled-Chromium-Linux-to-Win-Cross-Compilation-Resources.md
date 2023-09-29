@@ -123,19 +123,21 @@ In tools/clang/scripts/update.py
 
 # Populate mac toolchain
 
-mkdir -p build/mac_files/xcode_binaries
+1. cd src
 
-tar xJf /home/chromium/store/xcode_binaries_SDK-14.3-14E222b.tar.xz -C build/mac_files/xcode_binaries
+1. mkdir -p build/mac_files/xcode_binaries
 
-rm -rf build/mac_files/xcode_binaries/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/*
+1. tar xJf /home/chromium/store/xcode_binaries_SDK-14.3-14E222b.tar.xz -C build/mac_files/xcode_binaries
 
-tar xJf /home/chromium/store/cctools_20221018.tar.xz -C build/mac_files/xcode_binaries/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/
+1. rm -rf build/mac_files/xcode_binaries/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/*
 
-cd build/mac_files/xcode_binaries/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+1. tar xJf /home/chromium/store/cctools_20221018.tar.xz -C build/mac_files/xcode_binaries/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/
 
-mv strip strip.org
+1. cd build/mac_files/xcode_binaries/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
 
-ln -s  ../../../../../../../../../third_party/llvm-build/Release+Asserts/bin/llvm-objcopy strip
+1. mv strip strip.org
+
+1. ln -s  ../../../../../../../../../third_party/llvm-build/Release+Asserts/bin/llvm-objcopy strip
 
 **For debug/symbol builds: populate clang/dsymutil/bin with an Intel AMD x86_64 statically limked executable dsymutil:**
 
