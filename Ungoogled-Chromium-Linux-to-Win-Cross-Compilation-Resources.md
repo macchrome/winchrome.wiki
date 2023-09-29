@@ -104,7 +104,9 @@ Basically, xz (for arm64 builds), mig, and google toolbox for mac
 
 ### Prepare clang toolchain
 
-In tools/clang/scripts/update.py 
+Download macOS intrinsics
+
+Amend tools/clang/scripts/update.py 
 
 `   DownloadAndUnpackPackage(package_file, dir, host_os)`
 
