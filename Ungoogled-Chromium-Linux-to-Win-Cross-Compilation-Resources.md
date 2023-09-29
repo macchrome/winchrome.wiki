@@ -106,7 +106,7 @@ Basically, xz (for arm64 builds), mig, and google toolbox for mac
 
 Download macOS intrinsics
 
-Amend tools/clang/scripts/update.py 
+Amend _tools/clang/scripts/update.py_ 
 
 `   DownloadAndUnpackPackage(package_file, dir, host_os)`
 
