@@ -1,4 +1,4 @@
-# Chromium Linux to MS Windows Cross Compilation Resources
+# **Chromium Linux to MS Windows Cross Compilation Resources**
 
 **Chromium MS Windows Resource Compiler**  (rc.exe clone)
 
@@ -47,7 +47,7 @@ https://chromium.googlesource.com/chromium/src/+/refs/tags/111.0.5563.73/tools/c
 
 
 
-# Chromium Linux to macOS Cross Compilation Resources
+# **Chromium Linux to macOS Cross Compilation Resources**
 
 ## Ascertain current macOS SDK
 
