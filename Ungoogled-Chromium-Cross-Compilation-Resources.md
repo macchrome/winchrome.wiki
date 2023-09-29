@@ -1,4 +1,4 @@
-Welcome to the winchrome wiki!
+# Chromium Linux to MS Windows Cross Compilation Resources
 
 **Chromium MS Windows Resource Compiler**  (rc.exe clone)
 
