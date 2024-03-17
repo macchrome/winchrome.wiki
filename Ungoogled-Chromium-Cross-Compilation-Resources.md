@@ -183,6 +183,25 @@ XZ_OPT=-9 tar -cvJf Chromium.app.cromite-117.0.5938.112.tar.xz    Chromium.app/
 or
 XZ_OPT=-9 tar -cvJf Cromite.app-117.0.5938.112.tar.xz    Cromite.app/
 
+**Not necessary to build CCTools**
+
+
+1. cd src
+
+1. mkdir -p build/mac_files/xcode_binaries
+
+1. tar xJf /home/chromium/store/xcode_binaries_SDK-14.3-14E222b.tar.xz -C build/mac_files/xcode_binaries
+
+1. rm -rf build/mac_files/xcode_binaries/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/*
+
+1. mkdir build/mac_files/xcode_binaries/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+
+1. cd build/mac_files/xcode_binaries/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+
+1. ln -s  ../../../../../../../../../third_party/llvm-build/Release+Asserts/bin/llvm-objcopy strip
+
+1. ln -s  ../../../../../../../../../third_party/llvm-build/Release+Asserts/bin/llvm-objcopy install_name_tool
+
 
 
 
